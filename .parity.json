@@ -1,0 +1,55 @@
+{
+ "pairs": [
+  {
+   "name": "app",
+   "web": [
+    "app",
+    "lib"
+   ],
+   "phone": [
+    "mobile"
+   ]
+  }
+ ],
+ "webOnly": {},
+ "phoneOnly": {},
+ "baseline": {
+  "app": {
+   "web": [
+    "access-code",
+    "clear-photo-selection",
+    "copy-latest-photo",
+    "copy-phone-photo",
+    "copy-selected-photos",
+    "more-phone-photos",
+    "open-all-on-desktop",
+    "open-tab-on-desktop",
+    "refresh-phone-photos",
+    "refresh-phone-tabs",
+    "retry-copy-phone-photo",
+    "retry-phone-photos",
+    "retry-phone-tabs",
+    "select-phone-photo",
+    "show-tab-on-desktop",
+    "sign-in",
+    "sign-in-form",
+    "sign-out",
+    "skipped-tabs",
+    "wake-phone-chrome"
+   ],
+   "phone": [
+    "allow-photos",
+    "choose-photos",
+    "fix-keyboard-mouse",
+    "open-all-tabs",
+    "open-tab",
+    "photo-tile",
+    "send-photos",
+    "sound-mute",
+    "sound-volume",
+    "toggle-more",
+    "toggle-staying-tabs"
+   ]
+  }
+ }
+}
